@@ -25,7 +25,6 @@ Built using Node.js, Express.js, MongoDB, and EJS, Roamnest provides an interact
 - **Authorization:** Only listing owners can edit or delete their listings, and only review authors can delete their reviews.
 - **Session Management:** Persistent user sessions using Express Session and MongoDB.
 - **Flash Messages:** Display success and error notifications.
-- **Responsive UI:** A clean, responsive interface with the Ocean Breeze color theme.
 
 ---
 
