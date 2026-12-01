@@ -146,17 +146,6 @@ Make sure your MongoDB Atlas network access settings allow your application's co
 
 ---
 
-## 🚀 Future Improvements
-
-- Advanced property search and filtering.
-- Booking and reservation functionality.
-- User profile management.
-- Wishlist and saved properties.
-- Improved property recommendations.
-- Deployment and production optimization.
-
----
-
 ## 👨‍💻 Author
 
 **Aditya Singh Rajput**
