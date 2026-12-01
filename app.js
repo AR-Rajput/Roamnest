@@ -65,9 +65,6 @@ const sessionOptions = {
     }
 };
 
-// app.get("/",(req,res) => {
-//     res.send("root");
-// });
 
 app.use(session(sessionOptions));
 app.use(flash());
@@ -86,9 +83,14 @@ app.use((req,res,next) => {
     next();
 });
 
+// Root route
 app.use("/listings",listingRouter)
 app.use("/listings/:id/reviews",reviewRouter)
 app.use("/",userRouter);
+
+app.get("/", (req, res) => {
+    res.redirect("/listings");
+});
 
 app.all("/{*splat}",(req,res,next) => {
 next(new expressError(404,"Page not found!"));
