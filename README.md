@@ -2,6 +2,12 @@
 
 **Find your place. Make your journey.**
 
+🌐 Live Demo
+
+Visit Roamnest
+
+Explore the deployed Roamnest application and experience its features.
+
 Roamnest is a full-stack property rental and travel accommodation platform where users can explore unique stays, view property details, upload property listings, and share their experiences through reviews.
 
 Built using Node.js, Express.js, MongoDB, and EJS, Roamnest provides an interactive platform with user authentication, cloud-based image uploads, and location-based maps.
