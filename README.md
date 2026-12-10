@@ -2,6 +2,12 @@
 
 **Find your place. Make your journey.**
 
+🌐 Live Demo
+
+Visit Roamnest - https://roamnest-zl2t.onrender.com
+
+Explore the deployed Roamnest application and experience its features.
+
 Roamnest is a full-stack property rental and travel accommodation platform where users can explore unique stays, view property details, upload property listings, and share their experiences through reviews.
 
 Built using Node.js, Express.js, MongoDB, and EJS, Roamnest provides an interactive platform with user authentication, cloud-based image uploads, and location-based maps.
@@ -19,7 +25,6 @@ Built using Node.js, Express.js, MongoDB, and EJS, Roamnest provides an interact
 - **Authorization:** Only listing owners can edit or delete their listings, and only review authors can delete their reviews.
 - **Session Management:** Persistent user sessions using Express Session and MongoDB.
 - **Flash Messages:** Display success and error notifications.
-- **Responsive UI:** A clean, responsive interface with the Ocean Breeze color theme.
 
 ---
 
@@ -137,17 +142,6 @@ Make sure your MongoDB Atlas network access settings allow your application's co
 - The `.env` file is excluded from version control.
 - User passwords are managed through Passport Local Mongoose.
 - Authorization middleware protects listing and review operations.
-
----
-
-## 🚀 Future Improvements
-
-- Advanced property search and filtering.
-- Booking and reservation functionality.
-- User profile management.
-- Wishlist and saved properties.
-- Improved property recommendations.
-- Deployment and production optimization.
 
 ---
 
